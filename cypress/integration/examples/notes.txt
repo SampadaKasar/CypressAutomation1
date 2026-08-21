@@ -1,0 +1,12 @@
+cypress is async i nature as js is async but cypress takes care of it internallay.
+.then() method is internally taking care of it.
+promises comes with rejection, resolved, pending
+cypress supports to jquery methods
+non cypress commands can not resolve promises by themselves. we need to manually resolve it by then()
+Cypress internally uses jQuery for DOM access.
+✅ Cypress commands are async
+✅ Cypress uses command queue
+✅ Cypress does auto waiting
+✅ .then() gives previous command result
+✅ Promise states = Pending / Resolved / Rejected
+✅ Non-Cypress async code must be wrapped/resolved manually
